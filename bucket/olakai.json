@@ -1,12 +1,12 @@
 {
-    "version": "1.0.1",
+    "version": "1.1.0",
     "architecture": {
         "64bit": {
-            "url": "https://get.olakai.ai/cli/releases/go-v1.0.1/olakai_1.0.1_windows_amd64.zip",
+            "url": "https://get.olakai.ai/cli/releases/go-v1.1.0/olakai_1.1.0_windows_amd64.zip",
             "bin": [
                 "olakai.exe"
             ],
-            "hash": "704f0d46ccb84c35ecb26c5502bf281b7acd02736a3d64b00177efe3a6fb9415"
+            "hash": "3a4e5d2f6b1a7ac839c9ade5f1c0c8fbd3905f6133687e808a80e267446329c6"
         }
     },
     "homepage": "https://olakai.ai",
